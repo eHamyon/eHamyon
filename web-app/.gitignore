@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+#envioremental variables
+.env
+.env.*
+!.env.example

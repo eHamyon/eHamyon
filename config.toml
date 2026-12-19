@@ -1,2 +1,0 @@
-[functions.login-by-username]
-verify_jwt = false
